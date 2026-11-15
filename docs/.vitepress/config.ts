@@ -93,25 +93,38 @@ export default defineConfig({
           ]
         },
         {
-          text: '基础',
+          text: '基础运行时',
           items: [
-            { text: '数学', link: '/sdk/math' },
-            { text: '随机', link: '/sdk/random' },
             { text: '系统', link: '/sdk/system' },
-            { text: '类型转换', link: '/sdk/conversion' }
+            { text: '类型转换', link: '/sdk/conversion' },
+            { text: '测试框架', link: '/sdk/testing' },
+            { text: '模块工具', link: '/sdk/module-tools' },
+            { text: '标签工具', link: '/sdk/tag-tools' }
           ]
         },
         {
-          text: '文本',
+          text: '文本处理',
           items: [
             { text: '字符串', link: '/sdk/strings' },
             { text: '正则', link: '/sdk/regex' },
-            { text: '编码', link: '/sdk/encoding' },
-            { text: '模块工具', link: '/sdk/module-tools' }
+            { text: '编码', link: '/sdk/encoding' }
           ]
         },
         {
-          text: '时间',
+          text: '集合数据类型',
+          items: [
+            { text: '数组与字典', link: '/sdk/collections' }
+          ]
+        },
+        {
+          text: '数字与随机',
+          items: [
+            { text: '数学', link: '/sdk/math' },
+            { text: '随机', link: '/sdk/random' }
+          ]
+        },
+        {
+          text: '时间日期',
           items: [
             { text: '时间', link: '/sdk/time' },
             { text: '日期', link: '/sdk/date' }
@@ -123,13 +136,7 @@ export default defineConfig({
             { text: '文件', link: '/sdk/files' },
             { text: '进程', link: '/sdk/process' },
             { text: '网络', link: '/sdk/network' },
-            { text: '动态库', link: '/sdk/dynamic-library' }
-          ]
-        },
-        {
-          text: '测试',
-          items: [
-            { text: '测试框架', link: '/sdk/testing' }
+            { text: '动态库 FFI', link: '/sdk/dynamic-library' }
           ]
         }
       ],

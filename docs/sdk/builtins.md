@@ -123,7 +123,7 @@ print(type("x"))       # string
 print(type([]))        # array
 ```
 
-类型名称包括：`integer`、`float`、`string`、`boolean`、`nil`、`array`、`dict`、`error`、`tuple`、`module`、`function`、`class`、`instance`。
+类型名称包括：`integer`、`float`、`string`、`boolean`、`nil`、`array`、`dict`、`error`、`byte`、`char`、`handle`、`tuple`、`module`、`function`、`class`、`instance`。其中 `byte`、`char` 是字节与字符类型，`handle` 是 FFI 引入的不透明句柄类型，见 [动态库](./dynamic-library)。
 
 ## 数值截断
 
@@ -143,11 +143,12 @@ print(ord("A"))        # 65
 print(ord("凡"))       # 20961
 ```
 
-`char(整数)`：根据 Unicode 编码构造单字符串。
+`char(整数)`：根据 Unicode 编码构造字符值（`字符` 类型，非字符串）。
 
 ```凡
 print(char(65))        # A
 print(char(20961))     # 凡
+print(char(65) == 'A') # 真
 ```
 
 ## 注册标签处理
@@ -186,10 +187,10 @@ print(char(20961))     # 凡
 ```凡
 导入 "库/系统" 作为 系统
 
-系统.打印(系统.类型名(1))
+打印(系统.类型名(1))
 ```
 
-该模块有 9 个本地绑定函数，其中 8 个以 `公开` 暴露：`构造错误`、`类型名`、`截断`、`编码点`、`字符`、`长度`、`追加` 和 `失败`；`打印` 仅模块内使用，保持私有。
+该模块有 9 个本地绑定函数，其中 8 个以 `公开` 暴露：`构造错误`、`类型名`、`截断`、`编码点`、`字符`、`长度`、`追加` 和 `失败`；`打印` 仅模块内使用、保持私有，脚本输出请直接调用内建 `打印(...)`。
 
 ## 测试基础模块
 
