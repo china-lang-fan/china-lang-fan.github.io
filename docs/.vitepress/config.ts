@@ -122,7 +122,8 @@ export default defineConfig({
           items: [
             { text: '文件', link: '/sdk/files' },
             { text: '进程', link: '/sdk/process' },
-            { text: '网络', link: '/sdk/network' }
+            { text: '网络', link: '/sdk/network' },
+            { text: '动态库', link: '/sdk/dynamic-library' }
           ]
         },
         {
