@@ -79,6 +79,7 @@ export default defineConfig({
           items: [
             { text: '错误处理', link: '/guide/errors' },
             { text: '模块', link: '/guide/modules' },
+            { text: '包管理（fan 模块）', link: '/guide/package-manager' },
             { text: '标签', link: '/guide/tags' },
             { text: '测试', link: '/guide/testing' }
           ]
