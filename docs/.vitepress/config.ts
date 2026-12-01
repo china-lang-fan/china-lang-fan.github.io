@@ -71,7 +71,8 @@ export default defineConfig({
             { text: '模型', link: '/guide/models' },
             { text: '接口', link: '/guide/interfaces' },
             { text: '继承', link: '/guide/inheritance' },
-            { text: '原生类型方法', link: '/guide/primitive-methods' }
+            { text: '原生类型方法', link: '/guide/primitive-methods' },
+            { text: '宿主值编解码', link: '/guide/host-value-codec' }
           ]
         },
         {
