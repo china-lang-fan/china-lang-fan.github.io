@@ -95,49 +95,59 @@ export default defineConfig({
           ]
         },
         {
-          text: '基础运行时',
+          text: '基础',
           items: [
             { text: '系统', link: '/sdk/system' },
-            { text: '类型转换', link: '/sdk/conversion' },
             { text: '测试框架', link: '/sdk/testing' },
             { text: '模块工具', link: '/sdk/module-tools' },
             { text: '标签工具', link: '/sdk/tag-tools' }
           ]
         },
         {
-          text: '文本处理',
-          items: [
-            { text: '字符串', link: '/sdk/strings' },
-            { text: '正则', link: '/sdk/regex' },
-            { text: '编码', link: '/sdk/encoding' }
-          ]
-        },
-        {
-          text: '集合数据类型',
-          items: [
-            { text: '数组与字典', link: '/sdk/collections' }
-          ]
-        },
-        {
-          text: '数字与随机',
+          text: '数学',
           items: [
             { text: '数学', link: '/sdk/math' },
             { text: '随机', link: '/sdk/random' }
           ]
         },
         {
-          text: '时间日期',
+          text: '文本',
           items: [
-            { text: '时间', link: '/sdk/time' },
-            { text: '日期', link: '/sdk/date' }
+            { text: '字符串', link: '/sdk/strings' },
+            { text: '正则', link: '/sdk/regex' }
           ]
         },
         {
-          text: '系统交互',
+          text: '集合',
+          items: [
+            { text: '数组与字典', link: '/sdk/collections' }
+          ]
+        },
+        {
+          text: '时间',
+          items: [
+            { text: '时间与日期', link: '/sdk/time' },
+            { text: '日期（已并入时间模块）', link: '/sdk/date' }
+          ]
+        },
+        {
+          text: '输入输出',
           items: [
             { text: '文件', link: '/sdk/files' },
             { text: '进程', link: '/sdk/process' },
-            { text: '网络', link: '/sdk/network' },
+            { text: '网络', link: '/sdk/network' }
+          ]
+        },
+        {
+          text: '编解码',
+          items: [
+            { text: '编解码', link: '/sdk/encoding' },
+            { text: '类型转换（已并入编解码）', link: '/sdk/conversion' }
+          ]
+        },
+        {
+          text: '外部接口',
+          items: [
             { text: '动态库 FFI', link: '/sdk/dynamic-library' }
           ]
         }

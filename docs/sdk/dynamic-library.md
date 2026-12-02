@@ -1,9 +1,9 @@
 # 动态库（FFI）
 
-`库/动态库.凡` 让凡程序加载并调用系统里的外部 C 动态库（Linux 的 `.so`、macOS 的 `.dylib`、Windows 的 `.dll`），能力类似 C 的 `dlopen`/`dlsym` 或 Python 的 `ctypes`。Rust 解释器由 `libloading`、Go 解释器由 `purego` 支撑，两端同名同参同返回，且 Go 端保持 `CGO_ENABLED=0`。
+`外部接口/动态库.凡` 让凡程序加载并调用系统里的外部 C 动态库（Linux 的 `.so`、macOS 的 `.dylib`、Windows 的 `.dll`），能力类似 C 的 `dlopen`/`dlsym` 或 Python 的 `ctypes`。Rust 解释器由 `libloading`、Go 解释器由 `purego` 支撑，两端同名同参同返回，且 Go 端保持 `CGO_ENABLED=0`。
 
 ```凡
-导入 "库/动态库" 作为 动态库
+导入 "外部接口/动态库" 作为 动态库
 
 变量 库句柄, 打开错误 = 动态库.加载库("libc.so.6")
 变量 绝对值, 符号错误 = 动态库.取函数(库句柄, "abs", "整数", "整数")
