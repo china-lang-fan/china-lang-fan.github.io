@@ -79,6 +79,7 @@ export default defineConfig({
           text: '其他',
           items: [
             { text: '错误处理', link: '/guide/errors' },
+            { text: '并发编程', link: '/guide/concurrency' },
             { text: '模块', link: '/guide/modules' },
             { text: '包管理（fan 模块）', link: '/guide/package-manager' },
             { text: '标签', link: '/guide/tags' },
@@ -149,6 +150,12 @@ export default defineConfig({
           text: '外部接口',
           items: [
             { text: '动态库 FFI', link: '/sdk/dynamic-library' }
+          ]
+        },
+        {
+          text: '并发',
+          items: [
+            { text: '并发（协程与管道）', link: '/sdk/concurrency' }
           ]
         }
       ],
