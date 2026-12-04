@@ -186,6 +186,7 @@ export default defineConfig({
           items: [
             { text: '语法速查', link: '/reference/cheatsheet' },
             { text: '关键字', link: '/reference/keywords' },
+            { text: '与其他语言的差异', link: '/reference/language-differences' },
             { text: '内建函数', link: '/sdk/builtins' }
           ]
         }
